@@ -10,7 +10,7 @@
   "author": "Xiaosong Gao",
   "license": "MIT",
   "devDependencies": {
-    "@babel/core": "7.0.0",
+    "@babel/core": "7.29.6",
     "metro-react-native-babel-preset": "0.48.1"
   },
   "dependencies": {
